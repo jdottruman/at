@@ -382,7 +382,7 @@ font-size: 2rem;
   }
 
     .services {
-    padding: 4rem 1.1rem;
+    padding: 2rem 1.1rem;
   }
 
   .services__grid {
@@ -391,6 +391,9 @@ font-size: 2rem;
 
   .service-card {
     min-height: auto;
+  }
+  .services a span{
+    display: none;
   }
 
 }
