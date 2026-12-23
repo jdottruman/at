@@ -198,7 +198,7 @@
 
     .services__eyebrow {
     margin: 0 0 0.65rem;
-    color: #287d78;
+    color: var(--color-primary);
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.12em;
@@ -288,7 +288,7 @@
 
     .impact__eyebrow {
     margin: 0 0 0.65rem;
-    color: var(--color-accent);
+    color: var(--color-primary);
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.12em;
@@ -398,7 +398,7 @@
 
     .about__eyebrow {
     margin: 0 0 0.65rem;
-    color: #287d78;
+    color: var(--color-primary);
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.12em;
@@ -606,3 +606,4 @@
 
 
     }
+
