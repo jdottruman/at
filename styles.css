@@ -32,7 +32,7 @@
         --color-surface: #F5FAFA;
 
         /* Brand colors */
-        --color-primary: #017371;
+        --color-primary: #0D98ba;
         --color-primary-hover: #326957;
         --color-accent: #00cccc;
 
@@ -288,7 +288,7 @@
 
     .impact__eyebrow {
     margin: 0 0 0.65rem;
-    color: #287d78;
+    color: var(--color-accent);
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.12em;
@@ -349,6 +349,8 @@
     padding: 1.75rem;
     background: #e8f2f1;
     border-radius: 8px;
+        border: 1px solid var(--color-primary);
+
     }
 
     .impact__feature-mark {
@@ -358,7 +360,7 @@
     height: 2.5rem;
     place-items: center;
     color: #fff;
-    background: #287d78;
+    background: var(--color-primary);
     border-radius: 50%;
     font-size: 1.2rem;
     }
@@ -449,7 +451,7 @@
 
     .about__check {
     flex: 0 0 auto;
-    color: #287d78;
+    color: var(--color-accent);
     font-weight: 700;
     }
 
