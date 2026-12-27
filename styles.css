@@ -176,6 +176,7 @@ p {
   width: min(100%, var(--content-width));
   margin: 0 auto;
   padding: clamp(2.5rem, 7vw, 6rem) var(--page-gutter) clamp(4rem, 8vw, 7rem);
+  padding-top: 0;
 }
 
 .heroTitle {
@@ -497,6 +498,19 @@ p {
   font-size: 0.85rem;
 }
 
+.footerEmail {
+  grid-column: 2;
+  color: #d0d9d2;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-decoration-color: rgb(208 217 210 / 45%);
+  text-underline-offset: 4px;
+}
+
+.footerEmail:hover {
+  color: var(--paper);
+}
+
 /* Responsive layout */
 
 @media (max-width: 800px) {
@@ -630,6 +644,11 @@ p {
 
   .footerInner {
     grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
   }
 
   .footerContact {
@@ -640,6 +659,9 @@ p {
   }
 
   .footerCopyright {
+    grid-column: 1;
+  }
+    .footerEmail {
     grid-column: 1;
   }
 }
