@@ -11,23 +11,17 @@
 
     html , main {
         scroll-behavior: smooth;
-        background:#D3e5eb;
-        scroll-snap-type: y mandatory;
+        background:#D3e5eb  
 
     }
 
     body {
     font-family: "Playfair Display", serif;
-        background: var(--color-background);
+        /* background: var(--color-background); */
         color: var(--color-text);
     
     }
 
-
-.snapSection{
-    scroll-snap-align: start;
-    scroll-snap-stop: always;
-}
 
 
 
@@ -61,7 +55,6 @@
         align-items: center;
         width: 100%;
         padding: 1.25rem 6%;
-        background: var(--color-surface);
 
     }
 
